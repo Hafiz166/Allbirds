@@ -1,0 +1,26 @@
+{
+  "name": "allbirds_automation",
+  "version": "1.0.0",
+  "description": "Automation framework for Allbirds e-commerce using Playwright (JavaScript + POM).",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:report": "npx playwright show-report"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Usmanmalik101/allbirds_automation.git"
+  },
+  "keywords": ["playwright", "automation", "e2e", "javascript", "pom"],
+  "author": "Usman Malik",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Usmanmalik101/allbirds_automation/issues"
+  },
+  "homepage": "https://github.com/Usmanmalik101/allbirds_automation#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.55.1"
+  }
+}
+

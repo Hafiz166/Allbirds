@@ -1,0 +1,22 @@
+{
+  "user": {
+    "firstName": "Usman",
+    "lastName": "Malik",
+    "email": "usmanmalik2316@gmail.com",
+    "phone": "1234567890"
+  },
+  "address": {
+    "country": "United States",
+    "street": "123 Test Street",
+    "apartment": "Suite 45B",
+    "city": "New York",
+    "zip": "10001"
+  },
+  "payment": {
+    "cardNumber": "4242424242424242",
+    "expiryMonth": "03",
+    "expiryYear":"29",
+    "cvc": "123",
+    "cardHolder": "Usman Malik"
+  }
+}
